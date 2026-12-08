@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Padmini Travels — thoughtful travel planning, flights, visas, hotels and corporate travel support.">
+  <title>Padmini Travels | The world, thoughtfully planned</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:#23483d;background:#fffcf6;font-family:"Times New Roman",serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}:root{--cream:#F2E3C6;--ice:#E6F4FF;--green:#2E6B4F;--coral:#E65353;--sky:#A8DDF0;--ink:#23483d;--paper:#FFFCF6;--gold:#d8a85d;--serif:"Unkempt","Times New Roman",serif}.loader{position:fixed;inset:0;z-index:200;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;letter-spacing:.18em;text-transform:uppercase;font-size:11px;transition:opacity .5s,visibility .5s}.loader.done{opacity:0;visibility:hidden}.loader-plane{font-size:48px;animation:loaderFly 1.2s ease-in-out infinite alternate}@keyframes loaderFly{to{transform:translate(35px,-15px) rotate(8deg)}}.site-header{height:82px;position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:#fffcf6e8;backdrop-filter:blur(18px);border-bottom:1px solid #2e6b4f14}.brand{display:flex;align-items:center;gap:9px}.brand-mark{width:36px;height:36px;display:grid;place-items:center;border:1px solid var(--green);border-radius:50%;font-size:20px;color:var(--coral)}.brand-name{font-size:16px;font-weight:900;letter-spacing:.13em;line-height:1.1}.brand-name small{display:block;font-size:9px;letter-spacing:.38em;margin-top:4px}.nav-links{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:800}.nav-links>a:not(.nav-book){position:relative}.nav-links>a:not(.nav-book):after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:2px;background:var(--coral);transition:.25s}.nav-links>a:hover:after{width:100%}.nav-book{background:var(--green);color:white;padding:12px 19px;border-radius:30px}.nav-book span{margin-left:10px}.menu-toggle{display:none;background:none;border:0;font-size:25px;color:var(--green)}.hero{min-height:850px;height:100svh;max-height:1100px;position:relative;display:grid;place-items:center;overflow:hidden;padding:120px 20px 70px;background:radial-gradient(ellipse at 12% 20%,#a8ddf078,transparent 27%),radial-gradient(ellipse at 90% 75%,#E6535355,transparent 24%),linear-gradient(135deg,#fff9ed,#f3faf5 52%,#e6f4ff)}.hero:before,.hero:after{content:"";position:absolute;width:740px;height:740px;border:1px solid #2e6b4f20;border-radius:50%;pointer-events:none}.hero:after{width:560px;height:560px}.hero-sky{position:absolute;inset:0;background-image:radial-gradient(#2e6b4f15 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(transparent,black,transparent)}.hero-content{position:relative;z-index:2;text-align:center;max-width:900px}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:900;color:var(--green);margin:0 0 18px}.hero .eyebrow span{display:inline-block;width:28px;height:1px;background:var(--coral);vertical-align:middle;margin:0 9px}.hero-logo-wrap{display:flex;flex-direction:column;align-items:center;margin:16px auto 30px}.logo-globe{width:78px;height:78px;border:2px solid var(--coral);border-radius:50%;display:grid;place-items:center;position:relative;background:#fff9}.logo-globe b{font-size:39px;font-weight:400}.logo-globe span{position:absolute;right:-8px;top:0;color:var(--gold);font-size:22px}.logo-word{font-size:clamp(21px,3vw,31px);font-weight:500;letter-spacing:.22em;margin-top:10px;color:#2998ad}.logo-word small{display:block;font-size:12px;letter-spacing:.48em;color:#16708a;text-align:center;margin-top:3px}.hero h1{font:600 clamp(54px,8vw,105px)/.98 "Unkempt","Times New Roman",serif;letter-spacing:-.055em;margin:0 0 22px;color:#253e35}.hero h1 em,.section-heading h2 em,.about-copy h2 em,.continent-intro h3 em,.why-top h2 em,.contact-heading h2 em{font-style:italic;color:var(--green)}.hero-intro{font-size:17px;line-height:1.75;color:#60766c;max-width:610px;margin:0 auto 28px}.hero-actions{display:flex;align-items:center;justify-content:center;gap:27px}.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:15px 24px;border:0;border-radius:40px;font-size:13px;font-weight:900;transition:.25s}.button-green{background:var(--green);color:white;box-shadow:0 12px 28px #2e6b4f24}.button:hover{transform:translateY(-3px);box-shadow:0 16px 30px #2e6b4f2e}.text-link{font-size:13px;font-weight:900;border-bottom:1px solid #2e6b4f55;padding-bottom:5px}.flying-plane{position:absolute;z-index:3;left:-10%;top:22%;font-size:45px;color:#247c91;filter:drop-shadow(0 8px 5px #23483d25);animation:planeAcross 13s ease-in-out infinite}.flight-path{position:absolute;top:28%;left:0;width:100%;height:100px;border-top:1px dashed #2e6b4f45;border-radius:50%;transform:rotate(-6deg)}@keyframes planeAcross{0%{transform:translate(-4vw,20px) rotate(-8deg)}48%{transform:translate(62vw,-30px) rotate(3deg)}100%{transform:translate(120vw,-8px) rotate(8deg)}}.hero-stamp{position:absolute;right:7%;bottom:17%;width:112px;height:112px;border:1px solid #2e6b4f55;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:8px;letter-spacing:.18em;transform:rotate(13deg)}.hero-stamp b{font-size:25px;color:var(--coral)}.hero-bottom{position:absolute;bottom:24px;left:6vw;right:6vw;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.17em;color:#7b8b83}.section-pad{padding:115px 7vw}.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:8vw}.about-art{height:490px;max-width:520px;width:100%;justify-self:center;border-radius:48% 48% 28px 28px;background:linear-gradient(145deg,var(--sky),#fff8e7 56%,var(--coral));position:relative;display:grid;place-items:center;overflow:hidden}.about-art:before{content:"";position:absolute;inset:12%;border:1px dashed #2e6b4f70;border-radius:50%}.orbit{position:absolute;width:120%;height:48%;border:1px solid #fff9;border-radius:50%;transform:rotate(-24deg)}.orbit-two{transform:rotate(34deg);width:90%;height:70%}.about-sun{position:absolute;width:240px;height:240px;background:#fff7b5;border-radius:50%;top:5%;right:4%;filter:blur(1px)}.about-globe{font-size:clamp(150px,20vw,230px);z-index:1;filter:drop-shadow(0 20px 16px #23483d2c)}.art-note{position:absolute;z-index:2;padding:13px 18px;background:#fffcf0e8;border-radius:14px;font:600 15px/1.25 "Unkempt","Times New Roman",serif;box-shadow:0 10px 30px #23483d18}.note-one{left:5%;top:23%;transform:rotate(-8deg)}.note-two{right:4%;bottom:18%;transform:rotate(7deg)}.about-copy{max-width:590px}.about-copy h2,.section-heading h2,.why-top h2,.contact-heading h2{font:600 clamp(42px,5.2vw,68px)/1.03 "Unkempt","Times New Roman",serif;letter-spacing:-.04em;margin:0 0 22px}.about-copy>p:not(.eyebrow){font-size:15px;line-height:1.9;color:#5e7167}.about-facts{display:flex;gap:38px;margin-top:34px;padding-top:25px;border-top:1px solid #2e6b4f30}.about-facts strong{display:block;font:600 37px "Unkempt","Times New Roman",serif;color:var(--green)}.about-facts span{font-size:11px;color:#63766c}.services{background:#fffdf8}.section-heading{text-align:center;max-width:700px;margin:0 auto 52px}.section-heading h2{margin-bottom:14px}.section-heading>p:last-child{color:#718078;font-size:15px}.service-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{min-height:300px;text-align:left;border:1px solid #2e6b4f1b;border-radius:22px;padding:27px;background:#fff;display:flex;flex-direction:column;align-items:flex-start;position:relative;overflow:hidden;transition:.3s;box-shadow:0 9px 30px #23483d08}.service-card:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-80px;top:-90px;background:#a8ddf044;transition:.3s}.service-card:hover{transform:translateY(-7px);box-shadow:0 22px 45px #23483d18}.service-card:hover:after{transform:scale(1.5)}.service-cruise,.service-insurance{background:#f1f9fd}.service-visa,.service-events{background:#fff4ee}.service-icon{font-size:39px;margin-bottom:23px}.service-number{font-size:9px;letter-spacing:.2em;color:#8a9b91;font-weight:900}.service-card h3{font:600 29px "Unkempt","Times New Roman",serif;margin:8px 0}.service-card p{font-size:13px;color:#6e7d74;line-height:1.7;margin:0 0 25px;max-width:270px}.card-link{font-size:12px;font-weight:900;color:var(--green);margin-top:auto}.card-link b{margin-left:8px;color:var(--coral)}.packages{background:#eaf6f7;position:relative;overflow:hidden}.packages:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#2e6b4f12 1px,transparent 1px);background-size:22px 22px;pointer-events:none}.packages>*{position:relative}.plane-window{max-width:1000px;margin:0 auto 85px;height:390px;position:relative;perspective:1000px;transition:transform .5s}.window-view{position:absolute;inset:0;border:18px solid #fff;border-radius:47% / 48%;overflow:hidden;box-shadow:0 25px 60px #23483d26,inset 0 0 0 1px #fff}.window-view img{width:100%;height:100%;object-fit:cover;filter:saturate(.86)}.window-view:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#122c286e,transparent 80%)}.window-copy{position:absolute;z-index:2;left:12%;top:50%;transform:translateY(-50%);color:white;display:flex;flex-direction:column;align-items:flex-start}.window-copy span{font-size:10px;letter-spacing:.25em}.window-copy strong{font:600 clamp(38px,6vw,68px)/.95 "Unkempt","Times New Roman",serif;margin:12px 0 20px}.window-copy a{border:1px solid #fff9;border-radius:30px;padding:10px 19px;font-size:12px}.window-rim{position:absolute;inset:-15px;border:2px solid #fff;border-radius:47% / 48%;pointer-events:none}.continent-intro{text-align:center;margin:0 auto 32px}.continent-intro h3{font:600 clamp(31px,4vw,47px) "Unkempt","Times New Roman",serif;margin:0 0 8px}.continent-intro>p:last-child{color:#687b72;font-size:14px}.continent-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.continent-card{min-height:210px;border-radius:18px;padding:20px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 24px #23483d12;transition:.3s}.continent-card:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 20px 36px #23483d20}.continent-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#173b31d9,transparent 80%)}.continent-card:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-50px;top:-60px;background:#fff3;filter:blur(1px)}.continent-art{position:absolute;right:18px;top:17px;font-size:54px;filter:drop-shadow(0 7px 7px #173b3133)}.continent-label,.continent-card strong,.continent-arrow{position:relative;z-index:1;color:white}.continent-label{font-size:8px;letter-spacing:.17em;opacity:.85}.continent-card strong{font:600 23px "Unkempt","Times New Roman",serif;margin-top:6px}.continent-arrow{position:absolute;right:20px;bottom:22px;font-size:20px}.europe{background:linear-gradient(140deg,#9bb9d4,#637e9d)}.asia{background:linear-gradient(140deg,#e4a08a,#a75f53)}.africa{background:linear-gradient(140deg,#d6ad68,#9a7543)}.north{background:linear-gradient(140deg,#8cb3aa,#466e68)}.south{background:linear-gradient(140deg,#9ab68a,#4c7954)}.oceania{background:linear-gradient(140deg,#8acbd4,#438d9d)}.antarctica{background:linear-gradient(140deg,#c8e4ec,#779eae)}.package-note{text-align:center;color:#718078;font-size:11px;margin-top:27px}.why-us{background:#2e6b4f;color:white}.why-us .eyebrow{color:#cde5d6}.why-top{display:flex;justify-content:space-between;align-items:flex-end;gap:50px;max-width:1180px;margin:0 auto 70px}.why-top h2{margin:0}.why-top h2 em{color:#b8e0d0}.why-top>p{max-width:390px;color:#d2e4d9;line-height:1.8;font-size:15px;margin:0 0 8px}.why-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff35;border-bottom:1px solid #ffffff35}.why-item{padding:30px 24px 38px 0;border-right:1px solid #ffffff35;position:relative}.why-item:not(:first-child){padding-left:24px}.why-item:last-child{border:0}.why-item>span{font-size:10px;letter-spacing:.18em;color:#b6d5c5}.why-symbol{font-size:36px;color:#edb18e;margin:24px 0 13px}.why-item h3{font:600 23px "Unkempt","Times New Roman",serif;margin:0 0 9px}.why-item p{font-size:12px;line-height:1.8;color:#d1e2d8;margin:0}.legacy-strip{max-width:1180px;margin:60px auto 0;display:flex;align-items:center;justify-content:space-between;gap:20px}.legacy-strip span{font-size:9px;letter-spacing:.2em;color:#c4ded0}.legacy-strip strong{font:600 clamp(24px,3vw,36px) "Unkempt","Times New Roman",serif}.contact{background:#f5e7d0;display:grid;grid-template-columns:.85fr 1.15fr;gap:8vw;align-items:center}.contact-heading h2{font-size:clamp(48px,6vw,76px)}.contact-heading>p:not(.eyebrow){color:#66766d;max-width:360px;line-height:1.8}.contact-direct{display:flex;flex-direction:column;align-items:flex-start;gap:7px;margin-top:40px;padding-top:22px;border-top:1px solid #2e6b4f2c}.contact-direct span{font-size:11px;color:#738078}.contact-direct a{font-weight:900;font-size:14px}.enquiry-form{background:#fffefa;padding:37px 42px;border-radius:25px;box-shadow:0 22px 55px #694d2b15}.form-top{display:flex;justify-content:space-between;font-size:9px;letter-spacing:.18em;font-weight:900;color:#89958e}.enquiry-form h3{font:600 31px "Unkempt","Times New Roman",serif;margin:22px 0 25px}.enquiry-form label{display:flex;flex-direction:column;gap:8px;font-size:11px;font-weight:900;color:#4d6559;margin-bottom:17px}.enquiry-form input,.enquiry-form select{width:100%;border:0;border-bottom:1px solid #d9ded7;padding:11px 2px;background:transparent;color:#2e5144;outline:none;font-size:14px;border-radius:0}.enquiry-form input:focus,.enquiry-form select:focus{border-color:var(--green)}.enquiry-form input::placeholder{color:#a7b0aa}.form-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.submit-button{width:100%;margin-top:10px}.form-small{font-size:10px;color:#89958e;text-align:center;margin:14px 0 0}.footer{background:#1e4b3b;color:white;padding:55px 7vw 22px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:35px}.brand-footer .brand-mark{border-color:#d3e7da;color:var(--coral)}.brand-footer .brand-name{color:white}.footer-brand>p{font:italic 18px "Unkempt","Times New Roman",serif;color:#c3d9cc}.footer-address strong,.footer-contact strong{font-size:9px;letter-spacing:.2em;color:#b6d3c3}.footer-address p,.footer-contact a{display:block;font-size:12px;line-height:1.8;color:#d3e4da}.footer-contact a{margin-top:4px}.footer-bottom{grid-column:1/-1;border-top:1px solid #ffffff35;padding-top:18px;margin-top:15px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.12em;color:#bdd4c6}.modal-backdrop{position:fixed;inset:0;background:#132d25a8;z-index:150;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.25s}.modal-backdrop.open{opacity:1;visibility:visible}.modal{background:#fffaf0;padding:45px;border-radius:24px;max-width:480px;width:100%;position:relative}.modal-close{position:absolute;right:18px;top:13px;border:0;background:none;font-size:30px;color:var(--green)}.modal h2{font:600 39px/1.05 "Unkempt","Times New Roman",serif;margin:0 0 12px}.modal>p:not(.eyebrow){color:#718078;line-height:1.7;font-size:14px;margin-bottom:25px}.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}@media(max-width:900px){.nav-links{gap:15px}.nav-links a{font-size:12px}.section-pad{padding:90px 5vw}.about{gap:5vw}.service-grid{grid-template-columns:repeat(2,1fr)}.continent-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.why-item:nth-child(2){border-right:0}.why-item:nth-child(3){padding-left:0;border-top:1px solid #ffffff35}.why-item:nth-child(4){border-top:1px solid #ffffff35}.contact{gap:4vw}.enquiry-form{padding:30px}}@media(max-width:650px){.site-header{height:70px;padding:0 20px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fffcf6;padding:20px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid #2e6b4f20}.nav-links.open{display:flex}.nav-links a{font-size:14px}.nav-book{text-align:center}.hero{min-height:760px}.hero h1{font-size:54px}.hero-intro{font-size:15px}.hero-actions{flex-direction:column;gap:17px}.hero-stamp{width:82px;height:82px;right:5%;bottom:12%;font-size:7px}.hero-bottom{font-size:7px;letter-spacing:.08em}.hero-bottom span:nth-child(2){display:none}.about{grid-template-columns:1fr}.about-art{height:350px}.about-copy h2,.section-heading h2,.why-top h2{font-size:45px}.about-facts{gap:18px}.about-facts strong{font-size:30px}.about-facts span{font-size:9px}.service-grid{grid-template-columns:1fr}.service-card{min-height:255px}.plane-window{height:260px;margin-bottom:65px}.window-view{border-width:10px}.window-copy{left:10%}.window-copy strong{font-size:40px}.continent-grid{grid-template-columns:1fr 1fr;gap:10px}.continent-card{min-height:170px;padding:14px}.continent-card strong{font-size:18px}.continent-art{font-size:40px}.continent-label{font-size:7px}.why-top{display:block}.why-top>p{margin-top:25px}.why-grid{grid-template-columns:1fr 1fr}.why-item{padding:22px 13px 25px 0}.why-item:not(:first-child){padding-left:13px}.why-item:nth-child(3){padding-left:0}.why-item h3{font-size:19px}.why-item p{font-size:11px}.legacy-strip{flex-wrap:wrap}.legacy-strip strong{order:3;width:100%}.contact{grid-template-columns:1fr}.enquiry-form{padding:25px 20px}.form-two{grid-template-columns:1fr;gap:0}.footer{grid-template-columns:1fr 1fr;padding:42px 22px 20px;gap:25px}.footer-brand{grid-column:1/-1}.footer-bottom{gap:12px;flex-wrap:wrap}.footer-bottom span:nth-child(2){display:none}.modal{padding:35px 25px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Immersive airplane-window sequence */
+.destination-kicker{max-width:1100px;margin:0 auto 34px;text-align:center;font-size:10px;letter-spacing:.24em;font-weight:900;color:#527968}
+.destination-kicker span{color:var(--coral);font-size:18px;margin-right:8px}
+.window-journey{max-width:1080px;margin:0 auto 82px;transform-origin:center center;transition:transform .12s linear}
+.window-frame{height:clamp(340px,47vw,540px);position:relative;perspective:1200px;isolation:isolate}
+.cabin-wall{position:absolute;inset:-18px;border-radius:45% / 47%;background:linear-gradient(145deg,#e4d7c2,#fffaf0 38%,#d9cbb6 70%,#f7efdf);box-shadow:inset 0 0 0 1px #fff,0 26px 60px #23483d20}
+.window-glass{position:absolute;inset:20px 24px;border:20px solid #fdfaf2;border-radius:45% / 47%;overflow:hidden;background:#8cc8e5;box-shadow:inset 0 0 0 3px #b7aa96,0 10px 30px #23483d25;transform:scale(.82);transition:transform 1.5s cubic-bezier(.16,.78,.2,1)}
+.window-sky{position:absolute;inset:0;overflow:hidden;background:linear-gradient(180deg,#72b9df 0%,#b9e2f0 55%,#e9f5f3 100%)}
+.sun-glow{position:absolute;width:40%;height:45%;right:8%;top:-10%;background:#fff9d8;border-radius:50%;filter:blur(65px);opacity:.7}
+.cloud{position:absolute;width:250px;height:65px;background:#fff;border-radius:60px;filter:blur(1px);opacity:.92;box-shadow:30px 13px 30px #fff,75px 4px 26px #fff,-35px 10px 25px #fff}
+.cloud:before,.cloud:after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud:before{width:100px;height:100px;left:38px;top:-42px}.cloud:after{width:130px;height:115px;right:30px;top:-55px}
+.cloud-a{top:23%;left:-7%;transform:scale(.9);animation:cloudDrift 26s linear infinite}
+.cloud-b{top:56%;left:38%;transform:scale(.66);opacity:.75;animation:cloudDrift 34s linear infinite reverse}
+.cloud-c{top:12%;right:-13%;transform:scale(.58);opacity:.8;animation:cloudDrift 30s linear infinite}
+.cloud-d{bottom:13%;left:8%;transform:scale(.55);opacity:.72;animation:cloudDrift 39s linear infinite}
+@keyframes cloudDrift{0%{translate:-35px 0}50%{translate:45px 8px}100%{translate:-35px 0}}
+.wing{position:absolute;z-index:2;right:-5%;bottom:-8%;width:62%;height:53%;transform:rotate(-8deg);filter:drop-shadow(0 15px 12px #355b6a40)}
+.wing-main{position:absolute;inset:0;background:linear-gradient(165deg,#f9fbf8 0%,#dce7e6 48%,#a9c3c9 100%);clip-path:polygon(100% 0,100% 28%,0 100%,25% 68%)}
+.wing-flap{position:absolute;right:0;top:10%;width:33%;height:24%;background:linear-gradient(160deg,#dce8e6,#9eb8c1);clip-path:polygon(0 0,100% 0,100% 100%,0 65%)}
+.wing-tip{position:absolute;right:0;top:-2%;width:18%;height:27%;background:linear-gradient(160deg,#f5f8f5,#b5cbd0);clip-path:polygon(0 0,100% 0,100% 100%,18% 70%)}
+.window-message{position:absolute;z-index:4;left:11%;top:37%;color:#fff;text-shadow:0 2px 15px #17485d70;transition:opacity .6s,transform .8s}
+.window-message span{font-size:10px;letter-spacing:.23em;font-weight:900}
+.window-message h2{font:600 clamp(42px,7vw,82px)/.95 var(--serif);margin:16px 0}
+.window-message h2 em{color:#ffe0c9}.window-message p{font-size:14px;color:#fff}
+.window-rim{position:absolute;inset:0;border:22px solid #fffaf0;border-radius:45% / 47%;pointer-events:none;box-shadow:inset 0 0 0 2px #b6a992,0 0 0 2px #fff;z-index:5}
+.window-handle{position:absolute;right:3.2%;top:43%;height:70px;width:13px;border-radius:10px;background:linear-gradient(90deg,#b5a891,#fff9e9,#b5a891);z-index:6;box-shadow:0 2px 6px #4d493c35}
+.window-shine{position:absolute;inset:5% 8%;border-radius:45% / 47%;pointer-events:none;z-index:7;background:linear-gradient(115deg,#fff5 0%,transparent 28%,transparent 72%,#fff3 100%)}
+.window-caption{display:flex;justify-content:space-between;margin:25px 5% 0;font-size:9px;letter-spacing:.2em;color:#688277;font-weight:900}
+.window-caption span:last-child{color:#9a8773}
+.window-journey.in-view .window-glass{transform:scale(1)}
+.window-journey.zooming .window-glass{transform:scale(1.38)}
+.window-journey.zooming .window-message{opacity:0;transform:translateY(-50%) scale(.75)}
+.world-intro{text-align:center;margin:0 auto 34px}
+.world-intro h3{font:600 clamp(36px,5vw,58px)/1.05 var(--serif);margin:0 0 12px;letter-spacing:-.04em}
+.world-intro h3 em{color:var(--green)}.world-intro>p:last-child{font-size:14px;color:#6c8075}
+.world-map-wrap{max-width:1160px;margin:auto;background:#f9fcf7;border:1px solid #2e6b4f24;border-radius:28px;padding:20px 26px 18px;box-shadow:0 24px 65px #23483d12;transition:opacity .25s,transform .25s}
+.map-topline,.map-bottomline{display:flex;justify-content:space-between;font-size:9px;letter-spacing:.17em;color:#809187;font-weight:900}
+.world-map{height:clamp(300px,48vw,540px);position:relative;margin:12px auto 8px;overflow:hidden;border-radius:18px;background:linear-gradient(180deg,#e8f5f7,#f5faf6)}
+.real-world-map{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;filter:sepia(.08) hue-rotate(65deg) saturate(.65) contrast(.94)}
+.map-pin{position:absolute;border:1px solid #2e6b4f60;background:#fffdf4ed;color:#23483d;border-radius:30px;padding:9px 13px;font-size:clamp(7px,.85vw,10px);font-weight:900;letter-spacing:.09em;box-shadow:0 5px 16px #23483d1a;transition:.25s;white-space:nowrap;z-index:3}
+.map-pin span{color:#D94747;margin-right:5px}
+.map-pin:hover,.map-pin:focus-visible{background:#2e6b4f;color:white;transform:translateY(-4px) scale(1.07);outline:0;box-shadow:0 12px 25px #23483d30}
+.map-pin:hover span,.map-pin:focus-visible span{color:#FFC0B8}
+.pin-north{left:12%;top:27%}.pin-south{left:24%;top:66%}.pin-europe{left:47%;top:19%}.pin-africa{left:48%;top:51%}.pin-asia{left:70%;top:27%}.pin-oceania{right:3%;top:67%}.pin-antarctica{left:44%;bottom:3%}
+.map-plane{position:absolute;left:43%;top:40%;font-size:27px;color:#E65353;filter:drop-shadow(0 4px 4px #23483d30);animation:mapFlight 8s ease-in-out infinite;z-index:2;pointer-events:none}
+@keyframes mapFlight{0%,100%{transform:translate(-30px,10px) rotate(-15deg)}50%{transform:translate(70px,-30px) rotate(8deg)}}
+.map-bottomline{border-top:1px solid #2e6b4f18;padding-top:15px}
+.region-shortcuts{display:flex;justify-content:center;gap:12px;margin:25px auto 0;flex-wrap:wrap}
+.region-shortcuts button{background:#fffdf6;border:1px solid #2e6b4f35;border-radius:30px;padding:11px 18px;color:#2e6b4f;font-weight:900;font-size:11px;transition:.2s}
+.region-shortcuts button:hover{background:#2e6b4f;color:white;transform:translateY(-2px)}
+@media(max-width:650px){.window-frame{height:290px}.window-glass{inset:13px 12px;border-width:12px}.window-rim{border-width:12px}.window-handle{right:2%;width:8px;height:46px}.window-message{left:10%;top:35%}.window-message h2{font-size:43px}.window-caption{font-size:7px}.world-map-wrap{padding:14px 10px}.world-map{height:300px}.map-pin{padding:6px 7px;font-size:6px;letter-spacing:0}.pin-north{left:2%;top:25%}.pin-south{left:15%;top:65%}.pin-europe{left:39%;top:18%}.pin-africa{left:40%;top:50%}.pin-asia{left:63%;top:25%}.pin-oceania{right:0;top:65%}.pin-antarctica{left:36%;bottom:1%}.map-plane{font-size:19px}.map-topline,.map-bottomline{font-size:7px;letter-spacing:.08em}.destination-kicker{font-size:8px}}
+
+
+/* Updated Padmini palette, typography and window-to-atlas reveal */
+:root{--coral:#E65353;--sky:#A8DDF0;--serif:"Unkempt","Times New Roman",serif}
+body{font-family:"Times New Roman",serif}
+h1,h2,h3,.hero h1,.about-copy h2,.section-heading h2,.why-top h2,.contact-heading h2,
+.service-card h3,.world-intro h3,.window-message h2,.about-facts strong,.art-note,
+.place h3,.day h3,.itinerary>h2,.cta h2{font-family:"Unkempt","Times New Roman",serif}
+.window-blind{position:absolute;z-index:4;inset:0 0 auto;height:0;overflow:hidden;background:linear-gradient(180deg,#F7E4D8,#E65353 88%);border-bottom:0 solid #B9323A;box-shadow:0 8px 22px #762e2e25;transition:height 1s cubic-bezier(.7,0,.2,1),border-width 1s;pointer-events:none}
+.window-blind span{display:block;height:100%;background:repeating-linear-gradient(180deg,#F8D9D1 0 10px,#E65353 10px 13px);opacity:.92}
+.window-journey.blind-closing .window-blind{height:100%;border-bottom-width:8px}
+.window-journey.blind-opening .window-blind{height:0;border-bottom-width:0}
+.window-journey .window-glass{transform-origin:center}
+.window-journey.zooming .window-glass{transform:scale(1.18)}
+.world-intro,.world-map-wrap{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.world-intro.atlas-visible,.world-map-wrap.atlas-visible{opacity:1;transform:none}
+.world-map-wrap{background:#fff8f4;border-color:#E6535340}
+.world-map{background:linear-gradient(180deg,#A8DDF0 0%,#EAF6FC 100%)}
+.map-pin{border-color:#E6535360}
+.map-pin span{color:#D94747}
+.map-pin:hover,.map-pin:focus-visible{background:#D94747}
+.region-shortcuts button{border-color:#E6535360;color:#B8323A}
+.region-shortcuts button:hover{background:#D94747;color:#fff}
+.window-caption span:last-child{color:#D94747}
+@media(max-width:768px){
+ .window-journey.blind-closing .window-blind{height:100%}
+ .window-journey.blind-opening .window-blind{height:0}
+ .world-intro,.world-map-wrap{transition:opacity .65s ease,transform .65s ease}
+}
+
+
+/* One continuous cabin scene: the map is revealed in-place behind the airplane roller blind. */
+.window-atlas-scene{position:relative;max-width:1240px;min-height:780px;margin:0 auto 42px;display:grid;place-items:center;isolation:isolate}
+.window-journey{position:absolute;z-index:3;left:5%;right:5%;top:50%;width:90%;max-width:1080px;margin:0;transform:translateY(-50%);transform-origin:center;transition:opacity 1.15s ease,transform 1.3s cubic-bezier(.2,.7,.15,1)}
+.window-frame{height:clamp(340px,42vw,500px)}
+.window-glass{transform:scale(1);transition:transform 1.3s cubic-bezier(.2,.7,.15,1),opacity 1s ease}
+.window-journey.zooming{transform:translateY(-50%) scale(1.06)}
+.window-journey.window-fading{opacity:0;transform:translateY(-50%) scale(1.12);pointer-events:none}
+.window-blind{position:absolute;z-index:8;left:22px;right:22px;top:20px;height:0;overflow:hidden;border-radius:43% / 14%;background:linear-gradient(90deg,#d9cbb4,#fff8e9 12%,#e8dcc8 50%,#fff8e9 88%,#cdbb9e);box-shadow:0 9px 18px #423a2c38;transition:height 1.15s cubic-bezier(.72,0,.25,1);pointer-events:none}
+.blind-fabric{position:absolute;inset:0;background:linear-gradient(100deg,#c9c8c1 0%,#f0efea 16%,#d9d8d1 52%,#f7f6f1 86%,#bdbdb7 100%);box-shadow:inset 0 -8px 12px #8d7a5c20}
+.blind-rail{position:absolute;left:0;right:0;bottom:0;height:15px;background:linear-gradient(180deg,#fdf8ec,#bca98b);border-radius:0 0 9px 9px;box-shadow:0 4px 8px #51412b40;display:flex;justify-content:space-evenly;align-items:center}
+.blind-rail i{width:2px;height:5px;border-radius:2px;background:#9c896d}
+.window-journey.blind-closing .window-blind{height:calc(100% - 40px)}
+.window-journey.blind-opening .window-blind{height:0}
+.window-journey .window-rim{transition:opacity 1s ease}
+.window-journey.window-fading .window-rim,.window-journey.window-fading .window-handle,.window-journey.window-fading .window-shine{opacity:0}
+.window-caption{transition:opacity .6s ease}
+.window-journey.window-fading .window-caption{opacity:0}
+.atlas-reveal{position:relative;z-index:2;width:100%;max-width:1160px;padding:20px 24px;opacity:0;transform:scale(.9);pointer-events:none;transition:opacity 1.2s ease,transform 1.25s cubic-bezier(.2,.7,.15,1)}
+.atlas-reveal.atlas-visible{opacity:1;transform:scale(1);pointer-events:auto}
+.world-intro{margin:0 auto 24px}
+.world-map-wrap{opacity:1;transform:none;background:#fff8f4ed;border-color:#E6535350;box-shadow:0 25px 75px #23483d20;backdrop-filter:blur(8px)}
+.world-map{background:linear-gradient(180deg,#A8DDF0 0%,#EAF6FC 100%)}
+.window-journey.blind-closing .window-message{opacity:0}
+@media(max-width:768px){
+ .window-atlas-scene{min-height:690px;margin-bottom:20px}
+ .window-journey{left:50%;right:auto;width:96vw}
+ .window-frame{height:300px}
+ .window-blind{left:12px;right:12px;top:13px}
+ .window-journey.blind-closing .window-blind{height:calc(100% - 26px)}
+ .atlas-reveal{padding:14px 4px;transform:scale(.94)}
+ .atlas-reveal.atlas-visible{transform:scale(1)}
+ .world-intro{margin-bottom:14px}
+ .world-intro h3{font-size:34px}
+ .world-map-wrap{padding:12px 9px}
+ .world-map{height:clamp(230px,66vw,330px)}
+ .map-pin{font-size:6px;padding:6px 6px}
+}
+@media(prefers-reduced-motion:reduce){.window-journey,.window-blind,.atlas-reveal{transition:none!important}}
+
+
+/* Aircraft-window shade: a solid curved pull-down panel with a weighted grip rail */
+.window-blind{
+  left:7.5%!important;right:7.5%!important;top:5%!important;height:0;
+  border-radius:48% 48% 18% 18% / 18% 18% 7% 7%;
+  overflow:hidden;background:linear-gradient(100deg,#c9c8c1 0%,#f0efea 16%,#d9d8d1 52%,#f7f6f1 86%,#bdbdb7 100%);
+  box-shadow:0 8px 18px #17171735,inset 0 0 16px #ffffff88;
+  transition:height 2.4s cubic-bezier(.22,.72,.18,1)!important;
+}
+.blind-fabric{
+  background:linear-gradient(100deg,#c9c8c1 0%,#f0efea 16%,#d9d8d1 52%,#f7f6f1 86%,#bdbdb7 100%);
+  box-shadow:inset 0 0 18px #ffffff66,inset 0 -5px 9px #77766d30;
+}
+.blind-rail{
+  height:17px;background:linear-gradient(180deg,#f8f7f2,#c5c4bd 55%,#999890);
+  border-radius:3px 3px 12px 12px;box-shadow:0 5px 9px #2225;
+}
+.window-journey.blind-closing .window-blind{height:calc(100% - 40px)!important}
+.window-journey.blind-opening .window-blind{height:0!important}
+.atlas-reveal{opacity:0;transform:scale(.96);transition:opacity 1.8s ease,transform 2s cubic-bezier(.2,.7,.15,1);z-index:2}
+.atlas-reveal.atlas-visible{opacity:1;transform:scale(1);pointer-events:auto}
+.window-journey{transition:opacity 2.6s ease,transform 2.6s ease!important}
+.window-journey.window-fading{opacity:0;transform:translateY(-50%) scale(1.08);pointer-events:none}
+.window-atlas-scene{background:radial-gradient(ellipse at center,#f8eddb 0%,#F2E3C6 65%,#e7d6b7 100%);border-radius:30px;overflow:hidden}
+.window-atlas-scene:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 45%,#8b76551c 100%)}
+@media(max-width:768px){
+ .window-blind{left:5%!important;right:5%!important;top:4%!important}
+ .window-journey.blind-closing .window-blind{height:calc(100% - 26px)!important}
+ .window-atlas-scene{overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){
+ .window-blind,.window-journey,.atlas-reveal{transition-duration:.01ms!important}
+}
+
+
+/* Reversible window-to-atlas sequence: slow, continuous scroll-linked movement */
+#home.packages{padding:0;background:#A8DDF0;overflow:visible}
+.window-atlas-track{height:390vh;position:relative}
+.window-atlas-scene{position:sticky;top:82px;height:calc(100svh - 82px);min-height:560px;max-width:none;margin:0;border-radius:0;overflow:hidden;display:grid;place-items:center;isolation:isolate;background:linear-gradient(180deg,#8fd4ee 0%,#A8DDF0 48%,#d9f1fa 100%)}
+.window-atlas-scene:before{content:"";position:absolute;inset:-8%;z-index:0;pointer-events:none;background:linear-gradient(180deg,#ffffff12,transparent 45%,#ffffff20)}
+/* Soft clouds drift through the cabin backdrop while the window transforms */
+.window-atlas-scene:after{content:"";position:absolute;z-index:0;inset:-20% -35%;pointer-events:none;opacity:.78;background:radial-gradient(ellipse 17% 8% at 12% 27%,#fff 0 48%,transparent 72%),radial-gradient(ellipse 22% 10% at 42% 18%,#fff 0 45%,transparent 72%),radial-gradient(ellipse 19% 9% at 78% 34%,#fff 0 45%,transparent 72%),radial-gradient(ellipse 23% 10% at 24% 77%,#fff 0 45%,transparent 72%),radial-gradient(ellipse 18% 8% at 69% 82%,#fff 0 45%,transparent 72%),radial-gradient(ellipse 16% 7% at 91% 68%,#fff 0 45%,transparent 72%);filter:blur(10px);transform:translate3d(var(--cloud-x,0px),var(--cloud-y,0px),0) scale(1.08);will-change:transform}
+.window-atlas-scene{--cloud-x:0px;--cloud-y:0px}
+.window-journey{position:absolute;z-index:3;left:50%;right:auto;top:50%;width:min(90vw,1080px);max-width:1080px;margin:0;transform:translate(-50%,-50%) scale(1);transform-origin:center;will-change:transform,opacity;transition:opacity .12s linear,transform .12s linear!important}
+.window-frame{height:clamp(340px,42vw,500px)}
+.window-journey .window-blind{height:0!important;transition:none!important;will-change:height}
+.window-journey .window-message,.window-journey .window-caption,.window-journey .window-rim,.window-journey .window-handle,.window-journey .window-shine{transition:opacity .12s linear!important}
+.blind-fabric{background:linear-gradient(100deg,#c9c8c1 0%,#f0efea 16%,#d9d8d1 52%,#f7f6f1 86%,#bdbdb7 100%);box-shadow:inset 0 0 18px #ffffff66,inset 0 -5px 9px #77766d30}
+.blind-rail{height:17px;background:linear-gradient(180deg,#f8f7f2,#c5c4bd 55%,#999890);border-radius:3px 3px 12px 12px;box-shadow:0 5px 9px #2225}
+.atlas-reveal{position:absolute;z-index:2;left:50%;top:50%;width:min(1500px,98vw);height:calc(100% - 100px);max-height:none;overflow:visible;padding:0;opacity:0;transform:translate(-50%,-50%) scale(.92);transform-origin:center;pointer-events:none;will-change:opacity,transform;transition:opacity .12s linear,transform .12s linear!important}
+.atlas-reveal .world-intro{display:none}
+.atlas-reveal .world-intro h3{font-size:clamp(30px,4vw,46px)}
+.atlas-reveal .world-intro>p:last-child{margin:6px 0}
+.atlas-reveal .world-map-wrap{position:relative;width:100%;height:100%;padding:0;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.atlas-reveal .world-map{position:absolute;inset:0;width:100%;height:100%;margin:0;border-radius:0;background:transparent!important;overflow:visible}
+#services{scroll-margin-top:82px}
+@media(max-width:768px){
+ .window-atlas-track{height:360vh}
+ .window-atlas-scene{top:60px;height:calc(100svh - 60px);min-height:590px}
+ .window-journey{left:50%;right:auto;width:96vw}
+ .window-frame{height:clamp(250px,68vw,340px)}
+ .atlas-reveal{width:100vw;height:calc(100% - 110px);max-height:none;padding:0}
+ .atlas-reveal .world-intro{margin-bottom:8px}
+ .atlas-reveal .world-intro h3{font-size:clamp(27px,7vw,38px)}
+ .atlas-reveal .world-intro>p:last-child{font-size:11px}
+ .atlas-reveal .world-map-wrap{padding:10px 8px}
+ .atlas-reveal .world-map{height:clamp(185px,31vh,270px)}
+ .atlas-reveal .map-topline,.atlas-reveal .map-bottomline{font-size:6px}
+ .atlas-reveal .region-shortcuts{gap:6px;margin-top:8px}
+ .atlas-reveal .region-shortcuts button{min-height:35px;padding:7px 5px;font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.window-atlas-track{height:150vh}.window-atlas-scene:after{display:none}}
+</style>
+
+<style id="button-only-pages">
+.panel-source{display:none!important}
+.site-header .nav-panel-button{appearance:none;background:transparent;border:0;padding:8px 0;color:var(--ink);font:800 13px "Times New Roman",serif;cursor:pointer;position:relative}
+.site-header .nav-panel-button:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--coral);transition:width .25s}
+.site-header .nav-panel-button:hover:after{width:100%}
+.site-header .nav-book{border:0;font:800 13px "Times New Roman",serif;cursor:pointer}
+.destination-panels{position:fixed;inset:0;z-index:180;display:none;align-items:stretch;justify-content:center}
+.destination-panels.open{display:flex}
+.destination-panel-backdrop{position:absolute;inset:0;background:#173a32a8;backdrop-filter:blur(8px)}
+.destination-panel{position:relative;z-index:1;width:min(1180px,100%);height:100%;overflow:auto;background:var(--paper);box-shadow:0 0 70px #102a2440;animation:panelEnter .38s cubic-bezier(.2,.8,.2,1)}
+.destination-panel-close{position:sticky;top:14px;float:right;z-index:10;margin:14px 18px -58px 0;width:44px;height:44px;border:1px solid #2e6b4f35;border-radius:50%;background:#fffcf6ed;color:var(--green);font-size:29px;line-height:1;cursor:pointer;box-shadow:0 5px 20px #23483d18}
+.destination-panel-content{min-height:100%;padding-top:1px}
+.destination-panel-content>.services,.destination-panel-content>.why-us,.destination-panel-content>.contact{display:block!important}
+.destination-panel-content>.services{min-height:100vh}
+.destination-panel-content>.why-us{min-height:100vh}
+.destination-panel-content>.contact{min-height:100vh}
+body.panel-open{overflow:hidden}
+@keyframes panelEnter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){
+ .site-header .nav-panel-button{width:100%;text-align:left;padding:4px 0}
+ .destination-panel{width:100%;height:100%;border-radius:0}
+}
+</style>
+
+<style id="sky-map-refinements">
+/* Open sky continuity: the map floats directly in the same cloud-filled scene */
+.window-atlas-scene{background:linear-gradient(180deg,#8fd4ee 0%,#A8DDF0 52%,#dff4fb 100%)!important}
+.window-atlas-scene:after{opacity:.82!important}
+.window-journey{left:50%!important;right:auto!important;width:min(90vw,1080px)!important;transform:translate(-50%,-50%) scale(1)!important}
+.atlas-reveal{width:min(1500px,98vw)!important;height:calc(100% - 70px)!important;max-height:none!important;padding:0!important}
+.atlas-reveal .world-intro,.atlas-reveal .map-topline,.atlas-reveal .map-bottomline,.atlas-reveal .region-shortcuts{display:none!important}
+.atlas-reveal .world-map-wrap{position:relative!important;width:100%!important;height:100%!important;padding:0!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important}
+.atlas-reveal .world-map{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;margin:0!important;border-radius:0!important;background:transparent!important;overflow:visible!important}
+.atlas-reveal .real-world-map{width:100%!important;height:100%!important;object-fit:contain!important;mix-blend-mode:multiply;filter:saturate(.85) contrast(1.02)!important}
+.atlas-reveal .map-pin{z-index:3}
+.atlas-reveal .map-plane{z-index:4}
+@media(max-width:768px){
+ .window-journey{left:50%!important;width:96vw!important}
+ .atlas-reveal{width:100vw!important;height:calc(100% - 100px)!important}
+ .atlas-reveal .world-map{height:100%!important}
+}
+</style>
+</head>
+<body>
+  <div class="loader" id="loader"><span class="loader-plane">✈</span><span>Preparing for take-off</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Padmini Travels home">
+      <span class="brand-mark">✦</span>
+      <span class="brand-name">PADMINI <small>TRAVELS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#packages">Destinations</a><button type="button" class="nav-panel-button" data-open-panel="services">Services</button><button type="button" class="nav-panel-button" data-open-panel="why-us">Why Padmini</button><button type="button" class="nav-panel-button" data-open-panel="contact">Contact</button>
+      <button type="button" class="nav-book" data-open-panel="contact">Plan a trip <span>↗</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="packages section-pad" id="home">
+      <div class="window-atlas-track" id="packages">
+      <div class="window-atlas-scene" id="windowAtlasScene">
+      <div class="window-journey" id="windowJourney">
+        <div class="window-frame">
+          <div class="cabin-wall"></div>
+          <div class="window-glass"><div class="window-sky">
+            <div class="sun-glow"></div><div class="cloud cloud-a"></div><div class="cloud cloud-b"></div><div class="cloud cloud-c"></div><div class="cloud cloud-d"></div>
+            <div class="wing"><div class="wing-main"></div><div class="wing-flap"></div><div class="wing-tip"></div></div>
+            <div class="window-message"><span>YOUR NEXT ADVENTURE BEGINS HERE</span><h2>Somewhere<br><em>out there.</em></h2><p>Look out. The whole world is waiting.</p></div>
+          </div></div>
+          <div class="window-blind" aria-hidden="true"><div class="blind-fabric"></div><div class="blind-rail"><i></i><i></i><i></i></div></div><div class="window-rim"></div><div class="window-handle"></div><div class="window-shine"></div>
+        </div>
+        <div class="window-caption"><span>A VIEW FROM 35,000 FEET</span><span>SCROLL TO FLY CLOSER ↓</span></div>
+      </div>
+      <div class="atlas-reveal" id="atlasReveal">
+      <div class="world-intro" id="worldMapIntro"><p class="eyebrow">WHERE WILL YOU GO?</p><h3>One world. <em>Seven continents.</em></h3><p>Choose a continent on the map to discover handpicked destinations and sample travel plans.</p></div>
+      <div class="world-map-wrap" id="worldMapWrap">
+        <div class="map-topline"><span>✳ &nbsp; THE PADMINI TRAVEL ATLAS</span><span>SELECT A CONTINENT</span></div>
+        <div class="world-map" role="group" aria-label="Interactive world map with accurate continent shapes">
+          <img class="real-world-map" src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Blank_world_map_Robinson_projection.svg" alt="Accurate Robinson projection world map with country borders, showing all seven continents" loading="lazy">
+          <button class="map-pin pin-north" data-continent="north-america"><span>01</span> NORTH AMERICA</button>
+          <button class="map-pin pin-south" data-continent="south-america"><span>02</span> SOUTH AMERICA</button>
+          <button class="map-pin pin-europe" data-continent="europe"><span>03</span> EUROPE</button>
+          <button class="map-pin pin-africa" data-continent="africa"><span>04</span> AFRICA</button>
+          <button class="map-pin pin-asia" data-continent="asia"><span>05</span> ASIA</button>
+          <button class="map-pin pin-oceania" data-continent="oceania"><span>06</span> AUSTRALIA & OCEANIA</button>
+          <button class="map-pin pin-antarctica" data-continent="antarctica"><span>07</span> ANTARCTICA</button>
+          <div class="map-plane">✈</div>
+        </div>
+        <div class="map-bottomline"><span>✦ &nbsp; TAP A REGION TO EXPLORE</span><span>MAP: WIKIMEDIA COMMONS · CC0</span></div>
+        <div class="region-shortcuts" aria-label="Explore destinations by continent">
+          <button data-continent="north-america">Explore North America ↗</button>
+          <button data-continent="south-america">Explore South America ↗</button>
+          <button data-continent="europe">Explore Europe ↗</button>
+          <button data-continent="africa">Explore Africa ↗</button>
+          <button data-continent="asia">Explore Asia ↗</button>
+          <button data-continent="oceania">Explore Oceania ↗</button>
+          <button data-continent="antarctica">Explore Antarctica ↗</button>
+        </div>
+      </div>
+      </div><!-- /atlas-reveal -->
+      </div><!-- /window-atlas-scene -->
+      </div><!-- /window-atlas-track -->
+    </section>
+
+<section class="services section-pad panel-source" id="services">
+      <div class="section-heading reveal"><p class="eyebrow">HOW WE CAN HELP</p><h2>Every detail, <em>taken care of.</em></h2><p>Choose what you need and tell us a little about your plans. We'll take it from there.</p></div>
+      <div class="service-grid">
+        <button class="service-card service-flight reveal" data-service="Flights"><span class="service-icon">✈</span><span class="service-number">01 / AIR</span><h3>Flights</h3><p>Domestic and international flight bookings, thoughtfully arranged.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+        <button class="service-card service-cruise reveal" data-service="Cruises"><span class="service-icon">🚢</span><span class="service-number">02 / SEA</span><h3>Cruises</h3><p>Discover cruise options and let us help plan your time at sea.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+        <button class="service-card service-visa reveal" data-service="Visas"><span class="service-icon">🛂</span><span class="service-number">03 / DOCUMENTS</span><h3>Visas</h3><p>Visa assistance to help you prepare for a smoother departure.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+        <button class="service-card service-hotels reveal" data-service="Hotels"><span class="service-icon">🏨</span><span class="service-number">04 / STAYS</span><h3>Hotels</h3><p>Find a stay that suits your destination, schedule and style.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+        <button class="service-card service-events reveal" data-service="Conference & Corporate Travel"><span class="service-icon">🧳</span><span class="service-number">05 / BUSINESS</span><h3>Corporate travel</h3><p>Corporate trip bookings, bulk ticketing and dedicated account support.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+        <button class="service-card service-insurance reveal" data-service="Travel Insurance"><span class="service-icon">🛡️</span><span class="service-number">06 / PEACE OF MIND</span><h3>Travel insurance</h3><p>Travel insurance assistance for added confidence on your trip.</p><span class="card-link">Enquire now <b>↗</b></span></button>
+      </div>
+    </section>
+
+
+
+    <section class="why-us section-pad panel-source" id="why-us">
+      <div class="why-top reveal"><div><p class="eyebrow">THE PADMINI DIFFERENCE</p><h2>Not just booked.<br><em>Looked after.</em></h2></div><p>We believe the best travel experience is one where you feel supported before you leave, while you're away, and when you return.</p></div>
+      <div class="why-grid">
+        <article class="why-item reveal"><span>01</span><div class="why-symbol">♡</div><h3>Personal attention</h3><p>A close-knit client base means we get to know your preferences and look after the details that matter.</p></article>
+        <article class="why-item reveal"><span>02</span><div class="why-symbol">↗</div><h3>Quick responses</h3><p>We value your time. Our team works to respond promptly and keep your plans moving.</p></article>
+        <article class="why-item reveal"><span>03</span><div class="why-symbol">✳</div><h3>Dependable support</h3><p>From ticketing and visas to hotels and accounts, you can count on a team that takes ownership.</p></article>
+        <article class="why-item reveal"><span>04</span><div class="why-symbol">⌁</div><h3>Built on trust</h3><p>Many of our relationships grow through referrals — a reflection of the service we work hard to deliver.</p></article>
+      </div>
+      <div class="legacy-strip reveal"><span>ONE TEAM</span><strong>20+ years of putting people first.</strong><span>AND COUNTING ↗</span></div>
+    </section>
+
+    <section class="contact section-pad panel-source" id="contact">
+      <div class="contact-heading reveal"><p class="eyebrow">LET'S MAKE IT HAPPEN</p><h2>Your next trip<br><em>starts here.</em></h2><p>Tell us where you'd like to go. We'll get back to you on WhatsApp.</p>
+        <div class="contact-direct"><span>Prefer to speak directly?</span><a href="tel:+919989477154">+91 99894 77154</a><a href="mailto:padminitravels@gmail.com">padminitravels@gmail.com</a></div>
+      </div>
+      <form class="enquiry-form reveal" id="enquiryForm">
+        <div class="form-top"><span>TRIP ENQUIRY</span><span>✳ &nbsp; PADMINI TRAVELS</span></div>
+        <h3>Tell us about your journey.</h3>
+        <label>Your name<input type="text" name="name" placeholder="Full name" required></label>
+        <label>Where would you like to go?<input type="text" name="destination" placeholder="Destination or country" required></label>
+        <label>Travel dates<input type="text" name="dates" placeholder="e.g. 12–20 March 2027" required></label>
+        <label>Service required<select name="service" required><option value="">Choose a service</option><option>Flights</option><option>Cruises</option><option>Visas</option><option>Hotels</option><option>Conference & Corporate Travel</option><option>Travel Insurance</option><option>Complete holiday planning</option></select></label>
+        <div class="form-two"><label>WhatsApp number<input type="tel" name="whatsapp" placeholder="+91 ..." required></label><label>Contact number<input type="tel" name="phone" placeholder="+91 ..." required></label></div>
+        <button class="button button-green submit-button" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
+        <p class="form-small">Your details will be used to respond to your travel enquiry.</p>
+      </form>
+    </section>
+  </main>
+
+  <div class="destination-panels" id="destinationPanels" aria-hidden="true">
+    <div class="destination-panel-backdrop" data-close-panel></div>
+    <section class="destination-panel" role="dialog" aria-modal="true" aria-label="Padmini Travels information">
+      <button class="destination-panel-close" type="button" data-close-panel aria-label="Close panel">×</button>
+      <div class="destination-panel-content" id="destinationPanelContent"></div>
+    </section>
+  </div>
+
+  <footer class="footer panel-source" id="siteFooter">
+    <div class="footer-brand"><a class="brand brand-footer" href="#home"><span class="brand-mark">✦</span><span class="brand-name">PADMINI <small>TRAVELS</small></span></a><p>The world, thoughtfully planned.</p></div>
+    <div class="footer-address"><strong>FIND US</strong><p>Plot No. 24 & 25, 1st Floor,<br>Sarvasukhi Colony, West Marredpally,<br>Secunderabad – 500 026, Telangana, India</p></div>
+    <div class="footer-contact"><strong>SAY HELLO</strong><a href="tel:+919989477154">+91 99894 77154</a><a href="tel:+918978777154">+91 89787 77154</a><a href="tel:+914027700097">+91 40 27700 097</a><a href="mailto:padminitravels@gmail.com">padminitravels@gmail.com</a></div>
+    <div class="footer-bottom"><span>© 2026 Padmini Travels</span><span>MADE FOR THE LOVE OF TRAVEL ✳</span><a href="#home">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <div class="modal-backdrop" id="enquiryModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <p class="eyebrow">LET'S PLAN IT</p><h2 id="modalTitle">A trip worth looking forward to.</h2><p>We'll take you to the enquiry form and preselect your service.</p>
+      <button class="button button-green" id="modalContinue">Continue to enquiry <span>↗</span></button>
+    </div>
+  </div>
+  <script>
+
+// Services, Why Padmini and Contact are button-opened panels, not part of the scroll journey.
+(()=>{
+  const shell=document.getElementById('destinationPanels');
+  const content=document.getElementById('destinationPanelContent');
+  const sources=['services','why-us','contact'].map(id=>document.getElementById(id)).filter(Boolean);
+  const placeholders=new Map(sources.map(section=>{
+    const marker=document.createComment('panel-home-'+section.id);
+    section.parentNode.insertBefore(marker,section);
+    return [section.id,{section,marker}];
+  }));
+  const openPanel=(id)=>{
+    const item=placeholders.get(id);
+    if(!item)return;
+    content.replaceChildren();
+    content.appendChild(item.section);
+    shell.classList.add('open');
+    shell.setAttribute('aria-hidden','false');
+    document.body.classList.add('panel-open');
+    document.getElementById('navLinks')?.classList.remove('open');
+    shell.scrollTop=0;
+    content.scrollTop=0;
+  };
+  const closePanel=()=>{
+    for(const {section,marker} of placeholders.values()){
+      if(section.parentNode===content)marker.parentNode.insertBefore(section,marker);
+    }
+    content.replaceChildren();
+    shell.classList.remove('open');
+    shell.setAttribute('aria-hidden','true');
+    document.body.classList.remove('panel-open');
+  };
+  document.querySelectorAll('[data-open-panel]').forEach(button=>button.addEventListener('click',()=>openPanel(button.dataset.openPanel)));
+  shell.querySelectorAll('[data-close-panel]').forEach(button=>button.addEventListener('click',closePanel));
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&shell.classList.contains('open'))closePanel();});
+})();
+
+const loader=document.getElementById('loader');
+window.addEventListener('load',()=>setTimeout(()=>loader.classList.add('done'),550));
+const menuToggle=document.getElementById('menuToggle');
+const navLinks=document.getElementById('navLinks');
+menuToggle?.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+
+const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}
+}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
+
+const modal=document.getElementById('enquiryModal');
+const modalClose=document.getElementById('modalClose');
+let chosenService='';
+document.querySelectorAll('.service-card').forEach(card=>card.addEventListener('click',()=>{
+  chosenService=card.dataset.service;
+  document.getElementById('modalTitle').textContent=`Let's plan your ${chosenService.toLowerCase()} with Padmini.`;
+  modal.classList.add('open');modal.setAttribute('aria-hidden','false');
+}));
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true')}
+modalClose?.addEventListener('click',closeModal);
+modal?.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.getElementById('modalContinue')?.addEventListener('click',()=>{
+  closeModal();
+  const serviceSelect=document.querySelector('select[name="service"]');
+  if(serviceSelect){const match=[...serviceSelect.options].find(o=>o.text.toLowerCase().includes(chosenService.toLowerCase().split(' ')[0]));if(match)serviceSelect.value=match.value}
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+});
+
+const form=document.getElementById('enquiryForm');
+form?.addEventListener('submit',e=>{
+  e.preventDefault();
+  const data=new FormData(form);
+  const message=[
+    'Hello Padmini Travels! I would like to make a travel enquiry.',
+    `Name: ${data.get('name')}`,
+    `Destination: ${data.get('destination')}`,
+    `Travel dates: ${data.get('dates')}`,
+    `Service required: ${data.get('service')}`,
+    `WhatsApp number: ${data.get('whatsapp')}`,
+    `Contact number: ${data.get('phone')}`
+  ].join('\n');
+  const phone='919989477154';
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,'_blank','noopener');
+});
+
+// Continent experiences open in their own tab, with source-site destination inspiration and scroll reveals.
+const destinationJourneys={
+'europe':{name:'Europe',tag:'A little romance, a lot of wonder',hero:'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=2000&q=85',intro:'From timeless cities and grand architecture to coastlines, cuisine and countryside, Europe is made for journeys that stay with you.',places:[['France','Paris · Provence · French Riviera','Stroll through Paris, explore the lavender fields of Provence, and relax on the French Riviera. France is a perfect mix of romance, history, and natural beauty.','https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=85'],['Italy','Rome · Florence · Venice','Dive into the rich history of Rome, the art of Florence, and the romantic waterways of Venice. Italy is a feast for the senses with its historical landmarks and culinary delights.','https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=85'],['Spain','Barcelona · Madrid · Seville','Experience the vibrant energy of Barcelona, the grandeur of Madrid, and the flamenco spirit of Seville. Spain offers a dynamic mix of culture and tradition.','https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–3 · FRANCE','Paris','Visit the Eiffel Tower and Louvre, stroll the Champs-Élysées and Montmartre, enjoy a Seine cruise and discover classic Parisian cafés.'],['DAY 4–6 · ITALY','Rome','Explore the Colosseum, Roman Forum and Vatican City. Wander through Trastevere, toss a coin into the Trevi Fountain and enjoy the city’s food.'],['DAY 7–9 · SPAIN','Barcelona','Discover Gaudí’s Sagrada Família and Park Güell, walk La Rambla and the Gothic Quarter, and unwind at Barceloneta Beach.'],['DAY 10–12 · SPAIN','Madrid extension','If you have extra time, visit the Royal Palace, Prado Museum and Retiro Park in Spain’s lively capital.']]},
+'asia':{name:'Asia',tag:'Ancient wonders. Electric cities.',hero:'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2000&q=85',intro:'A continent of contrasts: centuries-old temples, energetic cities, mountain landscapes and unforgettable food.',places:[['Japan','Tokyo · Kyoto · Osaka','Immerse yourself in the cultural wonders of Tokyo, Kyoto, and Osaka. Experience ancient temples, modern technology, and exquisite cuisine.','https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=85'],['Thailand','Bangkok · Ayutthaya · Phuket','Explore the bustling streets of Bangkok, the historical ruins of Ayutthaya, and the serene beaches of Phuket. Thailand offers a perfect mix of adventure and relaxation.','https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=85'],['India','Delhi · Agra · Jaipur','Discover the rich history and vibrant culture in Delhi, Agra (Taj Mahal), and Jaipur. This golden triangle provides a deep dive into India’s heritage.','https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–2 · JAPAN','Tokyo','Explore Shibuya, visit Meiji Shrine, take in views from Tokyo Skytree and discover the nightlife of Shinjuku.'],['DAY 3–4 · SOUTH KOREA','Seoul','Visit Gyeongbokgung Palace, explore Myeongdong and Insadong, and take in city views from N Seoul Tower.'],['DAY 5–6 · CHINA','Beijing','Discover the Forbidden City, walk the Great Wall at Mutianyu and visit the Temple of Heaven.'],['DAY 7–8 · HONG KONG','Hong Kong','Ride the Star Ferry, explore Mong Kok markets and take the Peak Tram to Victoria Peak.']]},
+'africa':{name:'Africa',tag:'Wild landscapes. Stories that stay.',hero:'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=2000&q=85',intro:'Meet extraordinary wildlife, discover vibrant cities and experience landscapes that feel a world away.',places:[['Kenya','Maasai Mara · Nairobi · Mombasa','Embark on a safari in Maasai Mara, explore the vibrant city of Nairobi, and relax on the beaches of Mombasa. Kenya is the ultimate destination for wildlife and natural beauty.','https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=85'],['South Africa','Cape Town · Robben Island · Garden Route','Experience the cosmopolitan city of Cape Town, the historic Robben Island, and the scenic Garden Route. South Africa offers a rich blend of history, culture, and natural beauty.','https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=1200&q=85'],['Morocco','Marrakech · Chefchaouen · Merzouga','Wander through the souks of Marrakech, explore the blue streets of Chefchaouen, and experience the desert landscapes of Merzouga. Morocco is a feast for the senses.','https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–2 · KENYA','Nairobi','Explore Nairobi National Park, visit the Giraffe Centre and discover the city.'],['DAY 3–4 · MAASAI MARA','Maasai Mara','Embark on a safari in the reserve and, in season, witness the Great Migration.'],['DAY 5–6 · TANZANIA','Serengeti','Cross into Tanzania and experience the wildlife and vast landscapes of Serengeti National Park.'],['DAY 7–8 · ZANZIBAR','Zanzibar','Fly to the coast, unwind on the beaches and explore historic Stone Town.']]},
+'north-america':{name:'North America',tag:'Big-city energy. Wide-open nature.',hero:'https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85',intro:'From iconic skylines and cultural neighborhoods to dramatic national parks and beautiful coastlines.',places:[['United States','New York · Los Angeles · Washington, D.C.','Experience the hustle of New York City, the glam of Los Angeles, and the historic charm of Washington, D.C. The U.S. offers a mix of urban adventures and cultural landmarks.','https://images.unsplash.com/photo-1496588152823-86ff7695e68f?auto=format&fit=crop&w=1200&q=85'],['Canada','Vancouver · Toronto · Montreal','Discover the stunning landscapes of Vancouver, the multicultural vibe of Toronto, and the historic streets of Montreal. Canada is perfect for both urban exploration and natural beauty.','https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=85'],['Mexico','Cancun · Mexico City · Chichen Itza','Unwind on the beaches of Cancun, explore the cultural richness of Mexico City, and visit the ancient ruins of Chichen Itza. Mexico offers a vibrant mix of history, culture, and relaxation.','https://images.unsplash.com/photo-1512813195386-6cf811ad3542?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–3 · UNITED STATES','New York City','Visit the Statue of Liberty, Times Square and Central Park, explore the city’s neighborhoods and enjoy a Broadway show.'],['DAY 4–6 · CANADA','Toronto','See the CN Tower, explore the Distillery District and Kensington Market, and take a ferry to the Toronto Islands.'],['DAY 7–9 · MEXICO','Mexico City','Explore the Zócalo, Metropolitan Cathedral, Templo Mayor and the Frida Kahlo Museum.'],['DAY 10–12 · MEXICO','Cancun or Riviera Maya','Extend the trip with white-sand beaches, clear water and nearby Mayan sites such as Tulum or Chichen Itza.']]},
+'south-america':{name:'South America',tag:'Colour, rhythm and wild beauty.',hero:'https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?auto=format&fit=crop&w=2000&q=85',intro:'Rainforest adventures, mountain citadels, lively cities and a culture that welcomes you in.',places:[['Brazil','Rio de Janeiro · Salvador · Amazon','Soak in the vibrant culture of Rio de Janeiro, explore the historic city of Salvador, and trek through the Amazon rainforest. Brazil is a blend of lively cities and untamed wilderness.','https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=85'],['Argentina','Buenos Aires · Mendoza · Iguazu Falls','Dance the tango in Buenos Aires, sip wine in the vineyards of Mendoza, and marvel at the stunning Iguazu Falls. Argentina offers a diverse experience of culture, nature, and gastronomy.','https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=1200&q=85'],['Peru','Machu Picchu · Cusco · Lake Titicaca','Walk the ancient trails of Machu Picchu, explore the colonial charm of Cusco, and sail on Lake Titicaca. Peru is a land of rich history and breathtaking landscapes.','https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–3 · BRAZIL','Rio de Janeiro','See Christ the Redeemer, enjoy views from Corcovado, relax on Copacabana and Ipanema and explore Tijuca National Park.'],['DAY 4–6 · ARGENTINA','Buenos Aires','Wander La Boca and Recoleta, visit Plaza de Mayo and enjoy a tango show in San Telmo.'],['DAY 7–9 · PERU','Cusco & Machu Picchu','Explore Cusco and the Sacred Valley, then take the scenic train to the extraordinary Inca citadel of Machu Picchu.'],['DAY 10–12 · PERU','Lima','Extend the journey with Lima’s historic Plaza de Armas, Barranco neighborhood and celebrated food scene.']]},
+'oceania':{name:'Oceania',tag:'Coastal escapes and open horizons.',hero:'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=2000&q=85',intro:'Discover the islands and wide-open landscapes of the Pacific, with Australia and New Zealand at the heart of the journey.',places:[['Australia','Sydney · Great Barrier Reef · Melbourne','Experience the iconic Sydney Opera House, dive into the Great Barrier Reef, and explore the cultural richness of Melbourne. Australia’s diverse ecosystems and vibrant cities make it a must-visit.','https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=85'],['New Zealand','Queenstown · Rotorua · Auckland','Discover the stunning landscapes of Queenstown, the geothermal wonders of Rotorua, and the vibrant city life of Auckland. New Zealand is a paradise for adventure seekers and nature lovers.','https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1200&q=85'],['Sri Lanka','Anuradhapura · Nuwara Eliya · Galle','Explore ancient ruins, lush tea plantations and pristine beaches. Sri Lanka offers a rich tapestry of history, nature and coastal beauty.','https://images.unsplash.com/photo-1586613835341-7b7c8e8b3b0d?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–2 · SRI LANKA','Colombo','Visit Gangaramaya Temple, stroll Galle Face Green and explore the historic Fort area and Pettah markets.'],['DAY 3–4 · AUSTRALIA','Sydney','See the Opera House and Harbour Bridge, relax at Bondi Beach and explore The Rocks.'],['DAY 5–6 · AUSTRALIA','Melbourne','Discover laneways, the National Gallery of Victoria, Royal Botanic Gardens and Fitzroy’s café culture.'],['DAY 7–8 · NEW ZEALAND','Auckland','Take in views from the Sky Tower, explore Auckland Domain and enjoy Viaduct Harbour.']]},
+'antarctica':{name:'Antarctica',tag:'The edge of the extraordinary.',hero:'https://images.unsplash.com/photo-1517783999520-f068d7431a60?auto=format&fit=crop&w=2000&q=85',intro:'A once-in-a-lifetime expedition into a world of icebergs, quiet horizons and remarkable wildlife. Trips here are specialist expedition cruises, subject to season and availability.',places:[['Antarctic Peninsula','Icebergs · Penguins · Expedition cruises','Sail through dramatic channels, watch penguins along the shore and take in immense glaciers and ice formations.','https://images.unsplash.com/photo-1517783999520-f068d7431a60?auto=format&fit=crop&w=1200&q=85'],['South Shetland Islands','Wildlife · Volcanic landscapes','Discover rugged islands, extraordinary birdlife and striking volcanic scenery on a guided expedition.','https://images.unsplash.com/photo-1551415923-a2297c7fda79?auto=format&fit=crop&w=1200&q=85'],['Drake Passage','Open ocean · Expedition journey','The crossing is part of the adventure, with expert guides helping you understand the Southern Ocean and its wildlife.','https://images.unsplash.com/photo-1498623116890-37e912163d5d?auto=format&fit=crop&w=1200&q=85']],plan:[['PRE-EXPEDITION','Ushuaia, Argentina','Arrive in Ushuaia, meet the expedition team and prepare for the voyage.'],['DAYS 1–2','Drake Passage','Cross the Southern Ocean with onboard briefings from the expedition team.'],['DAYS 3–6','Antarctic Peninsula','Explore by expedition vessel and guided shore excursions, conditions permitting.'],['RETURN VOYAGE','Back to Ushuaia','Retrace the passage and return with a lifetime of memories.']]},
+'asia-pacific':{name:'Asia Pacific',tag:'Island life, culture and coastlines.',hero:'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85',intro:'A mix of island escapes, lush landscapes, heritage and laid-back coastal cities.',places:[['Sri Lanka','Colombo · Nuwara Eliya · Galle','Explore ancient ruins, tea plantations and beautiful beaches across this island rich in history and natural beauty.','https://images.unsplash.com/photo-1586613835341-7b7c8e8b3b0d?auto=format&fit=crop&w=1200&q=85'],['New Zealand','Queenstown · Rotorua · Auckland','Discover mountain scenery, geothermal wonders and vibrant city life.','https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1200&q=85'],['Australia','Sydney · Great Barrier Reef · Melbourne','See the Opera House, explore the reef and enjoy Melbourne’s cultural energy.','https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–2','Colombo','Discover Colombo’s temples, promenade, markets and local food.'],['DAY 3–4','Sydney','Visit the Opera House, Harbour Bridge and Bondi Beach.'],['DAY 5–6','Melbourne','Explore laneways, galleries and gardens.'],['DAY 7–8','Auckland','Enjoy the Sky Tower, Auckland Domain and Viaduct Harbour.']]},
+'middle-east':{name:'Middle East',tag:'Desert horizons and ancient stories.',hero:'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=2000&q=85',intro:'A region where futuristic skylines meet ancient cities, desert landscapes and warm hospitality.',places:[['United Arab Emirates','Dubai · Abu Dhabi · Ras Al Khaimah','Marvel at Dubai’s skyline, explore Abu Dhabi’s cultural heritage and relax on the beaches of Ras Al Khaimah.','https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=85'],['Jordan','Petra · Dead Sea · Wadi Rum','Walk through Petra, float in the Dead Sea and explore the dramatic landscapes of Wadi Rum.','https://images.unsplash.com/photo-1548786811-dd6e453ccca7?auto=format&fit=crop&w=1200&q=85'],['Oman','Musandam · Nizwa · Wahiba Sands','Discover Musandam’s fjords, Nizwa’s historic forts and the quiet beauty of the Wahiba Sands.','https://images.unsplash.com/photo-1605216663980-7e8c5c2c7f23?auto=format&fit=crop&w=1200&q=85']],plan:[['DAY 1–3 · UAE','Dubai','Visit Burj Khalifa, explore Dubai Mall and the Gold and Spice Souks, and enjoy a desert safari.'],['DAY 4–6 · OMAN','Muscat','Visit Sultan Qaboos Grand Mosque, Mutrah Souq, the Corniche and Oman’s historic forts.'],['DAY 7–9 · JORDAN','Amman','Explore the Citadel and Roman Theater and sample traditional Jordanian cuisine.'],['DAY 10–12 · JORDAN','Wadi Rum & Petra','Extend the journey with a desert jeep safari, a Bedouin camp stay and Petra.']]}
+};
+function openDestination(key){const d=destinationJourneys[key];if(!d)return;const tab=window.open('about:blank','_blank');if(!tab){alert('Please allow pop-ups for this page to open the destination.');return;}const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const cards=d.places.map((x,i)=>`<article class="place reveal"><img src="${x[3]}" alt="${esc(x[0])}"/><div><span>DESTINATION 0${i+1}</span><h3>${esc(x[0])}</h3><small>${esc(x[1])}</small><p>${esc(x[2])}</p><a class="book" href="https://wa.me/919989477154?text=${encodeURIComponent('Hello Padmini Travels! I would like to plan a trip to '+x[0]+'.')}" target="_blank">Plan this trip ↗</a></div></article>`).join('');const itinerary=d.plan.map((x,i)=>`<article class="day reveal"><div class="dayno">${String(i+1).padStart(2,'0')}</div><div><small>${esc(x[0])}</small><h3>${esc(x[1])}</h3><p>${esc(x[2])}</p></div></article>`).join('');tab.document.open();tab.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore ${esc(d.name)} | Padmini Travels</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffcf6;color:#23483d;font-family:'Times New Roman',serif}.nav{height:76px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;background:#fffcf6ed;position:sticky;top:0;z-index:4;backdrop-filter:blur(12px);border-bottom:1px solid #2e6b4f20}.brand{font-weight:900;letter-spacing:.15em}.brand small{display:block;font-size:9px;letter-spacing:.4em}.back{font-size:12px;font-weight:900;color:#2e6b4f}.hero{height:min(76vh,680px);min-height:480px;position:relative;display:flex;align-items:end;padding:8vw;background:linear-gradient(0deg,#132f29b8,transparent 80%),url('${d.hero}') center/cover}.hero:after{content:'';position:absolute;inset:18px;border:1px solid #ffffff70;pointer-events:none}.hero div{position:relative;z-index:1;color:white;max-width:800px}.eyebrow{font-size:10px;letter-spacing:.24em;font-weight:900}.hero h1{font:600 clamp(60px,10vw,120px)/.92 Unkempt,"Times New Roman",serif;margin:15px 0}.hero p{font:500 clamp(17px,2vw,22px) Unkempt,"Times New Roman",serif;color:#fff2e4}.intro{text-align:center;padding:90px 20px 45px;max-width:820px;margin:auto}.intro h2{font:600 clamp(35px,5vw,55px) Unkempt,"Times New Roman",serif;margin:0 0 15px}.intro p{color:#708078;line-height:1.8}.places{max-width:1120px;margin:auto;padding:0 24px 100px;display:grid;gap:28px}.place{display:grid;grid-template-columns:1fr 1fr;min-height:330px;background:white;border-radius:24px;overflow:hidden;box-shadow:0 15px 45px #23483d10}.place:nth-child(even) img{order:2}.place img{width:100%;height:100%;min-height:330px;object-fit:cover}.place>div{padding:clamp(25px,5vw,55px);align-self:center}.place span,.day small{font-size:9px;letter-spacing:.2em;color:#D94747;font-weight:900}.place h3,.day h3{font:600 36px Unkempt,"Times New Roman",serif;margin:10px 0 4px}.place small{font-size:11px;color:#819087}.place p,.day p{font-size:14px;line-height:1.85;color:#697b71}.book{display:inline-block;margin-top:10px;padding:12px 18px;border-radius:30px;background:#2e6b4f;color:white;font-size:11px;font-weight:900}.itinerary{background:#f1e5d0;padding:90px 24px}.itinerary>h2{text-align:center;font:600 clamp(38px,5vw,58px) Unkempt,"Times New Roman",serif;margin:0 0 48px}.days{max-width:850px;margin:auto}.day{display:grid;grid-template-columns:70px 1fr;gap:24px;padding:25px 0;border-top:1px solid #2e6b4f30}.dayno{font:600 38px Unkempt,"Times New Roman",serif;color:#D94747}.day h3{font-size:29px;margin:7px 0}.cta{text-align:center;padding:95px 20px;background:#2e6b4f;color:white}.cta h2{font:600 clamp(40px,6vw,65px) Unkempt,"Times New Roman",serif;margin:0 0 15px}.cta p{color:#d6e8dd}.cta a{display:inline-block;margin-top:20px;padding:15px 24px;border-radius:30px;background:#E65353;color:#203f35;font-weight:900;font-size:12px}.footer{text-align:center;padding:25px;font-size:10px;color:#7c8d83}.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.visible{opacity:1;transform:none}@media(max-width:700px){.place{grid-template-columns:1fr}.place:nth-child(even) img{order:0}.place img{height:240px;min-height:240px}.day{grid-template-columns:48px 1fr;gap:12px}.dayno{font-size:29px}.nav{height:66px;padding:0 20px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}</style>
+<style id="button-only-pages">
+.panel-source{display:none!important}
+.site-header .nav-panel-button{appearance:none;background:transparent;border:0;padding:8px 0;color:var(--ink);font:800 13px "Times New Roman",serif;cursor:pointer;position:relative}
+.site-header .nav-panel-button:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--coral);transition:width .25s}
+.site-header .nav-panel-button:hover:after{width:100%}
+.site-header .nav-book{border:0;font:800 13px "Times New Roman",serif;cursor:pointer}
+.destination-panels{position:fixed;inset:0;z-index:180;display:none;align-items:stretch;justify-content:center}
+.destination-panels.open{display:flex}
+.destination-panel-backdrop{position:absolute;inset:0;background:#173a32a8;backdrop-filter:blur(8px)}
+.destination-panel{position:relative;z-index:1;width:min(1180px,100%);height:100%;overflow:auto;background:var(--paper);box-shadow:0 0 70px #102a2440;animation:panelEnter .38s cubic-bezier(.2,.8,.2,1)}
+.destination-panel-close{position:sticky;top:14px;float:right;z-index:10;margin:14px 18px -58px 0;width:44px;height:44px;border:1px solid #2e6b4f35;border-radius:50%;background:#fffcf6ed;color:var(--green);font-size:29px;line-height:1;cursor:pointer;box-shadow:0 5px 20px #23483d18}
+.destination-panel-content{min-height:100%;padding-top:1px}
+.destination-panel-content>.services,.destination-panel-content>.why-us,.destination-panel-content>.contact{display:block!important}
+.destination-panel-content>.services{min-height:100vh}
+.destination-panel-content>.why-us{min-height:100vh}
+.destination-panel-content>.contact{min-height:100vh}
+body.panel-open{overflow:hidden}
+@keyframes panelEnter{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){
+ .site-header .nav-panel-button{width:100%;text-align:left;padding:4px 0}
+ .destination-panel{width:100%;height:100%;border-radius:0}
+}
+</style>
+
+</head><body><nav class="nav"><a class="brand" href="#top">PADMINI<small>TRAVELS</small></a><a class="back" href="javascript:window.close()">← BACK TO THE WORLD MAP</a></nav><header class="hero" id="top"><div><span class="eyebrow">PADMINI TRAVELS PRESENTS</span><h1>Explore ${esc(d.name)}.</h1><p>${esc(d.tag)}</p></div></header><section class="intro reveal"><span class="eyebrow">A JOURNEY TO REMEMBER</span><h2>${esc(d.name)}, thoughtfully planned.</h2><p>${esc(d.intro)}</p></section><section class="places">${cards}</section><section class="itinerary"><h2>This could be your trip.</h2><div class="days">${itinerary}</div></section><section class="cta"><h2>Let's make this journey yours.</h2><p>Tell us what you're dreaming of. We'll take care of the details.</p><a href="https://wa.me/919989477154?text=${encodeURIComponent('Hello Padmini Travels! I would like to plan a trip to '+d.name+'.')}" target="_blank">PLAN MY ${esc(d.name.toUpperCase())} TRIP ↗</a></section><footer class="footer panel-source" id="siteFooter">PADMINI TRAVELS · THE WORLD, THOUGHTFULLY PLANNED · +91 99894 77154</footer><script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));<\/script></body></html>`);tab.document.close();}
+document.querySelectorAll('[data-continent]').forEach(el=>el.addEventListener('click',()=>openDestination(el.dataset.continent)));
+const windowJourney=document.getElementById('windowJourney');
+const windowAtlasScene=document.getElementById('windowAtlasScene');
+const windowAtlasTrack=document.querySelector('.window-atlas-track');
+if(windowJourney && windowAtlasScene && windowAtlasTrack){
+  const atlasReveal=document.getElementById('atlasReveal');
+  const blind=windowJourney.querySelector('.window-blind');
+  const message=windowJourney.querySelector('.window-message');
+  const caption=windowJourney.querySelector('.window-caption');
+  const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+  const segment=(p,a,b)=>clamp((p-a)/(b-a));
+  let rafPending=false;
+  const ease=(v)=>{v=clamp(v);return v*v*(3-2*v)};
+  const renderWindowJourney=()=>{
+    rafPending=false;
+    const rect=windowAtlasTrack.getBoundingClientRect();
+    const travel=Math.max(1,windowAtlasTrack.offsetHeight-window.innerHeight);
+    const p=clamp(-rect.top/travel);
+    // The shade is a continuous, reversible scroll animation.
+    const close=ease(segment(p,.13,.29));
+    const open=ease(segment(p,.29,.48));
+    const shade=p<.13?0:p<.29?close:p<.48?1-open:0;
+    // Zoom further into the glass, then softly dissolve the frame into the map.
+    const zoomIn=ease(segment(p,.025,.59));
+    const dissolve=ease(segment(p,.46,.67));
+    const atlasAppear=ease(segment(p,.47,.68));
+    const atlasDisappear=1-ease(segment(p,.79,.96));
+    const windowReturn=ease(segment(p,.79,.96));
+    const windowOpacity=p<.46?1:p<.67?1-dissolve:p<.79?0:windowReturn;
+    const mapOpacity=p<.47?0:p<.68?atlasAppear:p<.79?1:atlasDisappear;
+    const zoom=p<.79?1+.52*zoomIn:1.52-.52*ease(segment(p,.79,.96));
+    const blindHeight=shade*(100-8);
+    windowJourney.style.setProperty('opacity',String(windowOpacity),'important');
+    windowJourney.style.setProperty('transform',`translate(-50%,-50%) scale(${zoom})`,'important');
+    windowJourney.style.pointerEvents=windowOpacity>.35?'auto':'none';
+    if(blind)blind.style.setProperty('height',`calc(${blindHeight}% - ${shade*40}px)`,'important');
+    if(message)message.style.opacity=String(windowOpacity*(1-shade));
+    if(caption)caption.style.opacity=String(windowOpacity*(1-shade));
+    if(atlasReveal){
+      const mapScale=.84+.16*mapOpacity;
+      atlasReveal.style.setProperty('opacity',String(mapOpacity),'important');
+      atlasReveal.style.setProperty('transform',`translate(-50%,-50%) scale(${mapScale})`,'important');
+      atlasReveal.style.pointerEvents=mapOpacity>.55?'auto':'none';
+    }
+    // Clouds travel across and slightly upward with the same scroll, then reverse naturally.
+    windowAtlasScene.style.setProperty('--cloud-x',`${Math.sin(p*Math.PI*1.7)*75 + p*115}px`);
+    windowAtlasScene.style.setProperty('--cloud-y',`${-p*72 + Math.cos(p*Math.PI*1.6)*24}px`);
+  };
+  const scheduleRender=()=>{if(!rafPending){rafPending=true;requestAnimationFrame(renderWindowJourney)}};
+  window.addEventListener('scroll',scheduleRender,{passive:true});
+  window.addEventListener('resize',scheduleRender);
+  window.addEventListener('orientationchange',scheduleRender);
+  renderWindowJourney();
+}
+
+  </script>
+</body>
+</html>
